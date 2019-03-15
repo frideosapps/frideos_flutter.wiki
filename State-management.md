@@ -2,7 +2,7 @@ By extending the AppStateModel interface it is possible to create a class to dri
 
 From the "theme changer" example:
 
-#### 1. Create a model for the app state:
+#### 1. Create a model for the app state extending the `AppStateModel`:
 ```dart
 class AppState extends AppStateModel {
   List<MyTheme> themes;
@@ -70,7 +70,7 @@ class AppState extends AppStateModel {
 }
 ```
 
-#### 2. Wrap the MaterialApp in the AppStateProvider:
+#### 2. Wrap the MaterialApp in the `AppStateProvider` widget:
 ```dart
 void main() => runApp(App());
 
@@ -98,7 +98,7 @@ class _AppState extends State<App> {
 }
 ```
 
-#### 3. Consume the data:
+#### 3. Consume the data with the `ValueBuilder` widget:
 ```dart
 class MaterialPage extends StatelessWidget {
   @override
@@ -129,7 +129,7 @@ class MaterialPage extends StatelessWidget {
 ```
 
 
-#### 4. Change the data (using a stream):
+#### 4. Change the theme:
 ```dart
 class SettingsPage extends StatelessWidget {
   @override
