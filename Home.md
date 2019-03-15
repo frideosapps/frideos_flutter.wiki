@@ -1,5 +1,3 @@
-
-
 Helpers for state management, streams and BLoC pattern, SharedPreferences and various widgets (animations, blur, transitions, timed widgets, scrollingtext, etc.).
 
 #### - [[State management]]
