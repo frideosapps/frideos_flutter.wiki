@@ -1,11 +1,11 @@
 Helpers for state management, streams and BLoC pattern, SharedPreferences and various widgets (animations, blur, transitions, timed widgets, scrollingtext, etc.).
 
-#### - [[State management]]
+### [[State management]]
 
 - AppStateModel
 - AppStateProvider
 
-#### - Streams and BLoC pattern
+### Streams and BLoC pattern
 
 - [[StreamedValue]]
 - StreamedTransformed
@@ -16,23 +16,23 @@ Helpers for state management, streams and BLoC pattern, SharedPreferences and va
 - StreamedSender
 - Tunnel pattern: ListSender and MapSender
 
-#### - Helper class with static methods for the SharedPreferences package
+### Helper class with static methods for the SharedPreferences package
 
-#### - Widgets for streams and futures
+### Widgets for streams and futures
 
 - ValueBuilder
 - StreamedWidget
 - ReceiverWidget
 - FuturedWidget
 
-#### - Classes for animations and timing
+### Classes for animations and timing
 
 - TimerObject
 - AnimatedObject
 - StagedObject
 - StagedWidget
 
-#### - Widgets for effects
+### Widgets for effects
 
 - LinearTransition
 - CurvedTransition
@@ -44,13 +44,13 @@ Helpers for state management, streams and BLoC pattern, SharedPreferences and va
 - AnimatedBlurWidget
 - WavesWidget
 
-#### - Various widgets
+### Various widgets
 
 - ScrollingText
 - HorizontalSlider
 - VerticalSlider
 
-#### - Examples built with this library
+### Examples built with this library
 - Example app
 - Theme changer and persistent theme with SharedPreferences
 - Counter app
