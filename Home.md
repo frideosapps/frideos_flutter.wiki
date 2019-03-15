@@ -9,8 +9,8 @@ Helpers for state management, streams and BLoC pattern, SharedPreferences and va
 
 - [[StreamedValue]]
 - StreamedTransformed
-- StreamedList
-- StreamedMap
+- [[StreamedList]]
+- [[StreamedMap]]
 - MemoryValue
 - HistoryObject
 - StreamedSender
@@ -20,7 +20,7 @@ Helpers for state management, streams and BLoC pattern, SharedPreferences and va
 
 ### Widgets for streams and futures
 
-- ValueBuilder
+- [[ValueBuilder]]
 - StreamedWidget
 - ReceiverWidget
 - FuturedWidget
