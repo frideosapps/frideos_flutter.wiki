@@ -48,8 +48,6 @@ Helpers for state management, streams and BLoC pattern, SharedPreferences and va
 #### Various widgets
 
 - ScrollingText
-- HorizontalSlider
-- VerticalSlider
 
 #### Examples built with this library
 - Example app
