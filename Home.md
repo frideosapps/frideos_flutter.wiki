@@ -62,4 +62,3 @@ Helpers for state management, streams and BLoC pattern, SharedPreferences and va
 ###  Dependencies
 
 - [RxDart](https://pub.dartlang.org/packages/rxdart)
-- [SharedPreferences](https://pub.dartlang.org/packages/shared_preferences) 
